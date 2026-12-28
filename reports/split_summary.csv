@@ -1,0 +1,4 @@
+split,n_rows,n_classes
+train,16809,11
+val,3602,11
+test,3603,11

@@ -1,0 +1,4 @@
+flowchart LR
+  A[Customer Complaint Text / CSV] --> B[Placeholder Normalization + TF-IDF (6000)]
+  B --> C[ONNX Runtime CPU: complaint_priority.onnx]
+  C --> D[11-Class Support Routing + SLA Priority Tier P1/P2/P3]

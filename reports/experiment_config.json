@@ -1,0 +1,19 @@
+{
+  "project": "Day 80 - ComplaintPriority",
+  "task": "multiclass_complaint_routing_and_sla_priority",
+  "seed": 42,
+  "smoke_test": false,
+  "device": "cuda",
+  "python_version": "3.13.16",
+  "torch_version": "2.11.0+cu130",
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-80-dataset/day80_complaintpriority",
+  "tfidf_max_features": 6000,
+  "upstream_sources": {
+    "bitext_support_complaints": "https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset",
+    "polyai_banking77": "https://huggingface.co/datasets/PolyAI/banking77",
+    "indonlu_smsa": "https://github.com/indobenchmark/indonlu"
+  },
+  "mlp_epochs": 16,
+  "mlp_batch_size": 128,
+  "mlp_lr": 0.002
+}

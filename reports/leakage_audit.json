@@ -1,0 +1,12 @@
+{
+  "split_strategy": "Placeholder normalization + full text MD5 deduplication before stratified 70/15/15 split",
+  "raw_total": 26872,
+  "clean_unique_counts": {
+    "train": 16809,
+    "val": 3602,
+    "test": 3603
+  },
+  "duplicates_removed": 2858,
+  "cross_split_md5_overlap": 0,
+  "verified_disjoint": true
+}

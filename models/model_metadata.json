@@ -1,0 +1,103 @@
+{
+  "project": "Day 80 - ComplaintPriority",
+  "champion_model": "mlp_pytorch",
+  "classes": [
+    "ACCOUNT",
+    "CANCEL",
+    "CONTACT",
+    "DELIVERY",
+    "FEEDBACK",
+    "INVOICE",
+    "ORDER",
+    "PAYMENT",
+    "REFUND",
+    "SHIPPING",
+    "SUBSCRIPTION"
+  ],
+  "n_features": 4637,
+  "priority_policy": {
+    "PAYMENT": {
+      "priority": "P1",
+      "tier": "URGENT",
+      "sla_hours": 1,
+      "queue": "Billing & Payment Escalations"
+    },
+    "REFUND": {
+      "priority": "P1",
+      "tier": "URGENT",
+      "sla_hours": 1,
+      "queue": "Refund & Disputes Desk"
+    },
+    "CANCEL": {
+      "priority": "P1",
+      "tier": "URGENT",
+      "sla_hours": 1,
+      "queue": "Retention & Cancellation Desk"
+    },
+    "ACCOUNT": {
+      "priority": "P2",
+      "tier": "HIGH",
+      "sla_hours": 4,
+      "queue": "Account Access & Security"
+    },
+    "ORDER": {
+      "priority": "P2",
+      "tier": "HIGH",
+      "sla_hours": 4,
+      "queue": "Order Operations"
+    },
+    "DELIVERY": {
+      "priority": "P2",
+      "tier": "HIGH",
+      "sla_hours": 4,
+      "queue": "Fulfillment & Logistics"
+    },
+    "INVOICE": {
+      "priority": "P2",
+      "tier": "HIGH",
+      "sla_hours": 4,
+      "queue": "Finance & Invoicing"
+    },
+    "SHIPPING": {
+      "priority": "P3",
+      "tier": "STANDARD",
+      "sla_hours": 24,
+      "queue": "Shipping Support"
+    },
+    "SUBSCRIPTION": {
+      "priority": "P3",
+      "tier": "STANDARD",
+      "sla_hours": 24,
+      "queue": "Subscription Care"
+    },
+    "FEEDBACK": {
+      "priority": "P3",
+      "tier": "STANDARD",
+      "sla_hours": 24,
+      "queue": "Customer Experience"
+    },
+    "CONTACT": {
+      "priority": "P3",
+      "tier": "STANDARD",
+      "sla_hours": 24,
+      "queue": "General Support Triage"
+    }
+  },
+  "onnx_validation": {
+    "onnx_file": "complaint_priority.onnx",
+    "ir_version": 10,
+    "opset": 17,
+    "input_name": "tfidf_features",
+    "max_abs_diff": 5.820766091346741e-10,
+    "passed": true,
+    "median_ms_cpu": 0.1349
+  },
+  "test_metrics": {
+    "macro_f1": 0.998353275905874,
+    "weighted_f1": 0.9983343141873093,
+    "accuracy": 0.9983347210657785,
+    "balanced_acc": 0.9982507467828348,
+    "macro_precision": 0.9984601770992168,
+    "macro_recall": 0.9982507467828348
+  }
+}

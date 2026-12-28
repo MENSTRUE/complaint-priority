@@ -1,0 +1,36 @@
+{
+  "data_dir": "/kaggle/input/datasets/loliwibu/day-80-dataset/day80_complaintpriority",
+  "files": [
+    {
+      "file": "banking77_train.csv",
+      "size_bytes": 646378,
+      "rows": 10003,
+      "columns": [
+        "text",
+        "label"
+      ]
+    },
+    {
+      "file": "bitext_support_complaints.csv",
+      "size_bytes": 19229347,
+      "rows": 26872,
+      "columns": [
+        "flags",
+        "instruction",
+        "category",
+        "intent",
+        "response"
+      ]
+    },
+    {
+      "file": "indonlu_smsa_train.csv",
+      "size_bytes": 2211106,
+      "rows": 11000,
+      "columns": [
+        "text",
+        "sentiment"
+      ]
+    }
+  ],
+  "dataset_sources_txt": "Project : Day 80 - ComplaintPriority\n================================================================\nOfficial Upstream Sources & Quick Audit:\n\n- File   : banking77_train.csv\n  URL    : https://huggingface.co/datasets/PolyAI/banking77\n  Note   : English banking complaints (77 fine-grained intent/urgency classes)\n  Status : SUCCESS\n  Audit  : rows=10,003 | cols(2)=['text', 'label'] | label[label]={15: 187, 28: 182, 6: 181, 75: 180, 19: 177}\n\n- File   : indonlu_smsa_train.csv\n  URL    : https://huggingface.co/datasets/indonlp/indonlu\n  Note   : Indonesian sentiment/complaint urgency corpus (IndoNLU SmSA)\n  Status : FAILED (Dataset scripts are no longer supported, but found indonlu.py)\n  Audit  : -\n\n- File   : bitext_support_complaints.csv\n  URL    : https://huggingface.co/datasets/bitext/Bitext-customer-support-llm-chatbot-training-dataset\n  Note   : Customer support complaints & 11 routing categories\n  Status : SUCCESS\n  Audit  : rows=26,872 | cols(5)=['flags', 'instruction', 'category', 'intent', 'response'] | label[category]={'ACCOUNT': 5986, 'ORDER': 3988, 'REFUND': 2992, 'CONTACT': 1999, 'INVOICE': 1999}\n\n=== PATCHED SOURCES (Day 80) ===\n\n- File   : indonlu_smsa_train.csv\n  URL    : https://raw.githubusercontent.com/IndoBenchmark/indonlu/master/dataset/smsa_doc-sentiment-prosa/train_preprocess.tsv\n  Note   : Official IndoNLU SmSA Indonesian sentiment/complaint corpus\n  Status : SUCCESS\n  Audit  : rows=11,000 | cols(2)=['text', 'sentiment'] | label[sentiment]={'positive': 6416, 'negative': 3436, 'neutral': 1148}\n"
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "text": "I try to delete my platinum account",
+    "true_category": "ACCOUNT",
+    "intent": "delete_account"
+  },
+  {
+    "text": "need assistance to see the withdrawal fee",
+    "true_category": "CANCEL",
+    "intent": "check_cancellation_fee"
+  },
+  {
+    "text": "I have got to contact customer assistance",
+    "true_category": "CONTACT",
+    "intent": "contact_customer_service"
+  },
+  {
+    "text": "where could I see what options for delivery I have?",
+    "true_category": "DELIVERY",
+    "intent": "delivery_options"
+  },
+  {
+    "text": "i dont know how i can leave feedback for ur products",
+    "true_category": "FEEDBACK",
+    "intent": "review"
+  },
+  {
+    "text": "I need to download bill #00108, how do I do it?",
+    "true_category": "INVOICE",
+    "intent": "get_invoice"
+  },
+  {
+    "text": "how to shop some items?",
+    "true_category": "ORDER",
+    "intent": "place_order"
+  },
+  {
+    "text": "is it possible to see your payment options?",
+    "true_category": "PAYMENT",
+    "intent": "check_payment_methods"
+  }
+]

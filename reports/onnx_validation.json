@@ -1,0 +1,9 @@
+{
+  "onnx_file": "complaint_priority.onnx",
+  "ir_version": 10,
+  "opset": 17,
+  "input_name": "tfidf_features",
+  "max_abs_diff": 5.820766091346741e-10,
+  "passed": true,
+  "median_ms_cpu": 0.1349
+}

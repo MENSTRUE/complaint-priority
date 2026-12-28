@@ -1,0 +1,31 @@
+{
+  "primary_source": "bitext_support_complaints.csv",
+  "total_clean_unique_complaints": 24014,
+  "n_classes": 11,
+  "classes": [
+    "ACCOUNT",
+    "CANCEL",
+    "CONTACT",
+    "DELIVERY",
+    "FEEDBACK",
+    "INVOICE",
+    "ORDER",
+    "PAYMENT",
+    "REFUND",
+    "SHIPPING",
+    "SUBSCRIPTION"
+  ],
+  "class_counts": {
+    "ACCOUNT": 5123,
+    "ORDER": 3061,
+    "REFUND": 2576,
+    "FEEDBACK": 1990,
+    "PAYMENT": 1986,
+    "CONTACT": 1966,
+    "SHIPPING": 1951,
+    "INVOICE": 1801,
+    "DELIVERY": 1627,
+    "SUBSCRIPTION": 992,
+    "CANCEL": 941
+  }
+}

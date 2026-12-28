@@ -1,0 +1,7 @@
+instruction,category,predicted_category,confidence
+I do not know what to do to see the status of ordrr {{Order Number}},ORDER,REFUND,0.9865
+i want assistance canceling the newslettersubscription,SUBSCRIPTION,ORDER,0.8313
+I need help to requestreimbursements,REFUND,ORDER,0.6899
+making order,ORDER,FEEDBACK,0.5978
+the delivery addrses isnt valid can i get some help,SHIPPING,DELIVERY,0.4413
+makepurchase,ORDER,REFUND,0.2016

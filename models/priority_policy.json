@@ -1,0 +1,68 @@
+{
+  "PAYMENT": {
+    "priority": "P1",
+    "tier": "URGENT",
+    "sla_hours": 1,
+    "queue": "Billing & Payment Escalations"
+  },
+  "REFUND": {
+    "priority": "P1",
+    "tier": "URGENT",
+    "sla_hours": 1,
+    "queue": "Refund & Disputes Desk"
+  },
+  "CANCEL": {
+    "priority": "P1",
+    "tier": "URGENT",
+    "sla_hours": 1,
+    "queue": "Retention & Cancellation Desk"
+  },
+  "ACCOUNT": {
+    "priority": "P2",
+    "tier": "HIGH",
+    "sla_hours": 4,
+    "queue": "Account Access & Security"
+  },
+  "ORDER": {
+    "priority": "P2",
+    "tier": "HIGH",
+    "sla_hours": 4,
+    "queue": "Order Operations"
+  },
+  "DELIVERY": {
+    "priority": "P2",
+    "tier": "HIGH",
+    "sla_hours": 4,
+    "queue": "Fulfillment & Logistics"
+  },
+  "INVOICE": {
+    "priority": "P2",
+    "tier": "HIGH",
+    "sla_hours": 4,
+    "queue": "Finance & Invoicing"
+  },
+  "SHIPPING": {
+    "priority": "P3",
+    "tier": "STANDARD",
+    "sla_hours": 24,
+    "queue": "Shipping Support"
+  },
+  "SUBSCRIPTION": {
+    "priority": "P3",
+    "tier": "STANDARD",
+    "sla_hours": 24,
+    "queue": "Subscription Care"
+  },
+  "FEEDBACK": {
+    "priority": "P3",
+    "tier": "STANDARD",
+    "sla_hours": 24,
+    "queue": "Customer Experience"
+  },
+  "CONTACT": {
+    "priority": "P3",
+    "tier": "STANDARD",
+    "sla_hours": 24,
+    "queue": "General Support Triage"
+  }
+}
